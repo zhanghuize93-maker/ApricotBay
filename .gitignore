@@ -1,0 +1,13 @@
+/Library/
+/Temp/
+/Logs/
+/UserSettings/
+/Build/
+/obj/
+/.vs/
+*.log
+*.csproj
+*.sln
+*.zip
+/Unity2022/
+
